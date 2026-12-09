@@ -1,0 +1,6 @@
+# never publish plain clips or keys
+*.mp4
+*.m4v
+*.mov
+*.webm
+*key*
